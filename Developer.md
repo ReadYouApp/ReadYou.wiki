@@ -1,3 +1,10 @@
+## Technology Stack
+
+- Design Guide: [Material You (M3)](https://m3.material.io)
+- Programming Language: [Kotlin](https://kotlinlang.org)
+- Android: [Jetpack](https://developer.android.com/jetpack)
+- UI Framework: [Jetpack Compose](https://developer.android.com/jetpack/compose)
+
 ## Build
 
 **Read You** is based on [Jetpack Compose](https://developer.android.com/jetpack/compose) toolkit for building Android's native UI.
