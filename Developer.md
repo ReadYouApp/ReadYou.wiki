@@ -1,4 +1,22 @@
-## Release Process
+## Build
+
+**Read You** is based on [Jetpack Compose](https://developer.android.com/jetpack/compose) toolkit for building Android's native UI.
+
+1. First you need to get the source code of **Read You**.
+
+   ```shell
+   git clone https://github.com/Ashinch/ReadYou.git
+   ```
+
+2. Then open it via [Android Studio (latest version)](https://developer.android.com/studio).
+
+3. Select the `GitHub*` variant in Build Variants bar (optional).
+
+4. When you click the `▶ Run` button, it will be built and run automatically.
+
+    > In case of lag, please build release version.
+
+## Release
 
 The purpose of this page is to document Read You's release processes for future maintainers.
 
