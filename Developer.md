@@ -1,5 +1,3 @@
-## Release Process
-
 The purpose of this page is to document Read You's release processes for future maintainers.
 
 On 2024-01-09, Ashinch shared their typical release process (here: https://github.com/Ashinch/ReadYou/discussions/501#discussioncomment-8068725). This page is meant to document that process more permanently for future maintainers.
