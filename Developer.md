@@ -1,4 +1,4 @@
-## Technology Stack
+## Technology
 
 - Design Guide: [Material You (M3)](https://m3.material.io)
 - Programming Language: [Kotlin](https://kotlinlang.org)
