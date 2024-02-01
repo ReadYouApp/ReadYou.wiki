@@ -1,3 +1,3 @@
 - [Usage](https://github.com/Ashinch/ReadYou/wiki/Usage)
-- [Developer](https://github.com/Ashinch/ReadYou/wiki/Developer)
+- [Develop](https://github.com/Ashinch/ReadYou/wiki/Develop)
 - [Terms of Service](https://github.com/Ashinch/ReadYou/wiki/Terms-of-Service)
