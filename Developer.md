@@ -2,7 +2,7 @@
 
 **Read You** is based on [Jetpack Compose](https://developer.android.com/jetpack/compose) toolkit for building Android's native UI.
 
-1. First you need to get the source code of **Read You**.
+1. First you need to get the source code of **Read You**:
    ```shell
    git clone https://github.com/Ashinch/ReadYou.git
    ```
