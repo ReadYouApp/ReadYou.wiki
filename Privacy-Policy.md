@@ -1,5 +1,3 @@
-# Privacy Policy
-
 I take your privacy very seriously.
 
 **Read You** does not collect any user data, and all sensitive information (passwords and other account information) is securely stored in the local application database on your device.
