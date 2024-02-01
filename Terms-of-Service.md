@@ -24,5 +24,5 @@ This policy does not apply to third-party services that you use with **Read You*
 
 ## Appendix
 
-- [1] https://github.com/Ashinch/ReadYou
-- [2] https://www.gnu.org/licenses/gpl-3.0.html
+- \[1\] https://github.com/Ashinch/ReadYou
+- \[2\] https://www.gnu.org/licenses/gpl-3.0.html
