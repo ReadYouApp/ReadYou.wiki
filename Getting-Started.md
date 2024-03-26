@@ -1,4 +1,4 @@
-## Before You Begin
+## Before the start
 
 Before using **Read You**, an Android RSS reader, you may need to understand some information about [RSS](https://en.wikipedia.org/wiki/RSS).
 
